@@ -2,6 +2,8 @@
 
 An interactive, bilingual (Hindi & English) Indian wedding digital invitation built as a zero-dependency, single-page web experience (`index.html`). Designed with an ivory, maroon, and antique-gold aesthetic, liquid-glass cards, a wax-sealed envelope intro, a scratch-to-reveal wedding date card, an interactive family photo album, event flip cards, live countdown, and one-tap WhatsApp RSVP.
 
+**Live Demo:** [guddu11122.github.io/Indian-Wedding-Invitation-Template](https://guddu11122.github.io/Indian-Wedding-Invitation-Template/)
+
 > **Template Notice:** All names, dates, phone numbers, Google Maps links, and personal photos have been replaced with generic demo placeholders so you can customize and publish your own invitation safely.
 
 ## Screenshots
@@ -105,8 +107,8 @@ A [`vercel.json`](vercel.json) file is already included with security headers an
 
 1. Push this repository to GitHub.
 2. Go to **Settings → Pages** in your repository.
-3. Under **Build and deployment**, select **Deploy from a branch**, pick `main` and `/ (root)`, and save.
-4. Note: If deploying to a project subpath (`https://<user>.github.io/<repo>/`), update root-relative asset paths like `/og-image.jpg` and `/favicon.*` in `<head>` to relative paths (`og-image.jpg`, `favicon.ico`, etc.).
+3. Under **Build and deployment**, select **Deploy from a branch**, pick `main` and `/ (root)`, and click **Save**.
+4. Your site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two. All assets in [`index.html`](index.html) use relative paths so it works on project subpaths out of the box (for WhatsApp/social preview thumbnails, you may optionally set `og:image` and `twitter:image` to your full `https://...` URL).
 
 ## License
 
